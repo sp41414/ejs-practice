@@ -1,0 +1,18 @@
+<html>
+
+<head>
+	<title>lilleley ejs</title>
+	<link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+	<%- include('navbar', {links: links}) %>
+	<p>Users: </p>
+		<ul>
+			<% users.forEach((user)=> { %>
+				<%- include('users/user', {user: user}); %>
+					<% }); %>
+		</ul>
+</body>
+
+</html>
